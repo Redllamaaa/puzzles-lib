@@ -1,0 +1,4 @@
+jdk:
+  - openjdk25
+install:
+  - ./gradlew -I jitpack-nosign.init.gradle publishToMavenLocal -x :NeoForge:publishToMavenLocal -x test
