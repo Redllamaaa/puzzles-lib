@@ -1,2 +1,0 @@
-// JitPack has no signing key; publish unsigned.
-allprojects { afterEvaluate { p -> if (p.plugins.hasPlugin('signing')) { p.signing.required = false } } }
